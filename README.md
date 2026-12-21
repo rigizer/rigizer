@@ -57,13 +57,57 @@
 
 - 실무
 
-| 프로젝트 | 기간 | 소개 | 기술 스택 | 링크 |
+<table>
+  <tr>
+    <th align="left" nowrap>프로젝트</th>
+    <th nowrap>기간</th>
+    <th align="left">소개</th>
+    <th align="left" nowrap>기술 스택</th>
+    <th nowrap>링크</th>
+  </tr>
+  <tr>
+    <td nowrap><b>세무전표 Agent</b></td>
+    <td align="center" nowrap>26.10 - 26.12</td>
+    <td>접수된 전표와 증빙자료를 LLM을 이용하여 판정 후 전자결재에 표시할 검토결과를 만드는 AI Agent</td>
+    <td nowrap>Python, Node.js</td>
+    <td align="center" nowrap>SK텔레콤</td>
+  </tr>
+  <tr>
+    <td nowrap><b>가족등록 Agent</b></td>
+    <td align="center" nowrap>26.08 - 26.10</td>
+    <td>가족관계/혼인증명 서류를 OCR로 읽어 등록 가능한 가족을 선별하고, 기존 등록 여부와 관계를 확인해 등록까지 이어 주는 AI Agent</td>
+    <td nowrap>Python, Node.js</td>
+    <td align="center" nowrap>SK텔레콤</td>
+  </tr>
+  <tr>
+    <td nowrap><b>해밀평생교육원</b></td>
+    <td align="center" nowrap>25.02 - 25.03</td>
+    <td>Java JSP로 구성되어 있는 LMS 시스템 유지/보수</td>
+    <td nowrap>Java, JSP, MSSQL</td>
+    <td align="center" nowrap>페르세우스그룹<br>(해밀평생교육원)</td>
+  </tr>
+  <tr>
+    <td nowrap><b>한눈에쇼핑</b></td>
+    <td align="center" nowrap>21.07 - 22.05</td>
+    <td>LG U+ IPTV 홈쇼핑 통합 서비스 '한눈에쇼핑'의 웹 스크래핑 엔진 및 방송 상품-온라인 쇼핑몰 상품 매칭 시스템 개발</td>
+    <td nowrap>Python</td>
+    <td align="center" nowrap>이팝콘(LG U+)</td>
+  </tr>
+  <tr>
+    <td nowrap><b>데이터 수집엔진</b></td>
+    <td align="center" nowrap>21.02 - 22.05</td>
+    <td>국내외 온라인 쇼핑몰의 상품정보를 수집하는 웹 스크래핑 엔진 개발</td>
+    <td nowrap>Java, Python,<br>Node.js, AWS EC2</td>
+    <td align="center" nowrap>이팝콘</td>
+  </tr>
+</table>
+<!-- | 프로젝트 | 기간 | 소개 | 기술 스택 | 링크 |
 | :--- | :---: | :--- | :-- | :---: |
 | **세무전표 Agent** | 26.10 - 26.12 | 접수된 전표와 증빙자료를 LLM을 이용하여 판정 후 전자결재에 표시할 검토결과를 만드는 AI Agent | Python, Node.js | SK텔레콤 |
 | **가족등록 Agent** | 26.08 - 26.10 | 가족관계/혼인증명 서류를 OCR로 읽어 등록 가능한 가족을 선별하고, 기존 등록 여부와 관계를 확인해 등록까지 이어 주는 AI Agent | Python, Node.js | SK텔레콤 |
 | **해밀평생교육원** | 25.02 - 25.03 | Java JSP로 구성되어 있는 LMS 시스템 유지/보수 | Java, JSP, MSSQL | 페르세우스그룹 (해밀평생교육원) |
 | **한눈에쇼핑** | 21.07 - 22.05 | LG U+ IPTV 홈쇼핑 통합 서비스 '한눈에쇼핑'의 웹 스크래핑 엔진 및 방송 상품-온라인 쇼핑몰 상품 매칭 시스템 개발 | Python | 이팝콘(LG U+) |
-| **데이터 수집엔진** | 21.02 - 22.05 | 국내외 온라인 쇼핑몰의 상품정보를 수집하는 웹 스크래핑 엔진 개발 | Java, Python, <br>Node.js, AWS EC2 | 이팝콘 |
+| **데이터 수집엔진** | 21.02 - 22.05 | 국내외 온라인 쇼핑몰의 상품정보를 수집하는 웹 스크래핑 엔진 개발 | Java, Python, <br>Node.js, AWS EC2 | 이팝콘 | -->
 
 
 
