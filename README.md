@@ -52,16 +52,13 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 - **[notepad](https://github.com/rigizer/notepad)** · 실시간 공유 메모장
   10개 채널을 여러 명이 동시에 편집하는 웹 메모장. **Socket.IO**로 변경 사항을 즉시 전파하고, DB 없이 파일로 저장해 **재시작 후에도 내용 복원**.
 
+- **[아이 북 유](https://github.com/project-ibooku/library-backend)** · 동네 도서 리뷰 앱의 API 서버 (2024.09 — 2025.01)
+  도서 리뷰를 위치와 함께 나누고 주변 도서관의 대출 가능 여부를 알려 주는 앱. **2인 팀**에서 **백엔드 API · DB 설계 · 배포 자동화** 담당.
+  Java · Spring Boot · JPA · MariaDB 기반.
+
 ---
 
-## 📚 Selected Past Work
-
-### SKT FLY AI Challenger 8기 · 교육생 (`2025.12 — 2026.02`)
-
-- **[T.mate](https://github.com/skt-dorandoran)** — 청각장애인을 위한 AI 음성 통화 Android 앱 · **팀장** · **Android 앱 총괄** + 통화 시그널링 서버
-- 상대방의 말 → **실시간 자막**, 입력한 글 → **음성**으로 전달 · Kotlin · Jetpack Compose · **커스텀 WebRTC**
-- **[llm-chatbot](https://github.com/rigizer/llm-chatbot)** — 사용자가 정한 성격과 관계 설정으로 대화하는 LLM 챗봇 · 팀 프로젝트 · **FastAPI + LangChain** 백엔드와 채팅 화면 구현 + **Docker · Nginx Proxy Manager** 서버 구성 문서화
-- **대상 (개인부문)** 수상
+## 💼 Work Experience
 
 ### 팀스파르타 · 멀티캠퍼스 · AI 교육 보조강사 (`2026.05 — 2026.08`)
 
@@ -77,16 +74,28 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 
 - **해밀평생교육원 LMS** — Java JSP 기반 시스템 유지/보수 · MSSQL 관리
 - 개발서버 이전 + 인수/인계 문서 작성
-
-### 아이 북 유 · 백엔드 (`2024.09 — 2025.01`)
-
-- **[library-backend](https://github.com/project-ibooku/library-backend)** — 도서 리뷰를 위치와 함께 나누고 주변 도서관의 대출 가능 여부를 알려 주는 앱의 API 서버
-- **백엔드 API · DB 설계 · 배포 자동화** 담당 · Java · Spring Boot · JPA · MariaDB
+- 신입 개발자 채용을 위한 문제 출제 + 면접관 참여
 
 ### 삼성청년SW아카데미 9-10기 · 프로젝트 실습코치 (`2023.06 — 2024.05`)
 
 - 교육생 프로젝트 코칭 + 전국 교육생 대상 **Linux 코치세션** 진행
 - Docker · Jenkins · GitLab CI/CD 학습자료 제공
+
+### 이팝콘 · 데이터수집팀 · Backend Developer (`2021.02 — 2022.05`)
+
+- **한눈에쇼핑** — LG U+ IPTV 홈쇼핑 통합 서비스의 스크래핑 엔진 + 방송 상품 ↔ 온라인 쇼핑몰 상품 매칭 시스템 개발 (Python)
+- **데이터 수집엔진** — 국내외 온라인 쇼핑몰 상품정보 웹 스크래핑 엔진 개발 (Java · Python · Node.js · AWS EC2)
+
+---
+
+## 📚 Education & Training
+
+### SKT FLY AI Challenger 8기 · 교육생 (`2025.12 — 2026.02`)
+
+- **[T.mate](https://github.com/skt-dorandoran)** — 청각장애인을 위한 AI 음성 통화 Android 앱 · **팀장** · **Android 앱 총괄** + 통화 시그널링 서버
+- 상대방의 말 → **실시간 자막**, 입력한 글 → **음성**으로 전달 · Kotlin · Jetpack Compose · **커스텀 WebRTC**
+- **[llm-chatbot](https://github.com/rigizer/llm-chatbot)** — 사용자가 정한 성격과 관계 설정으로 대화하는 LLM 챗봇 · 팀 프로젝트 · **FastAPI + LangChain** 백엔드와 채팅 화면 구현 + **Docker · Nginx Proxy Manager** 서버 구성 문서화
+- **대상 (개인부문)** 수상
 
 ### 삼성청년SW아카데미 8기 · 교육생, 모바일 트랙 (`2022.08 — 2023.06`)
 
@@ -94,11 +103,6 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 - [CAR-BORN](https://github.com/rigizer/carborn) — 블록체인 기반 중고차 거래 플랫폼 (Java · Spring Boot · Klaytn · AWS EC2)
 - [비피](https://github.com/rigizer/kiosk-bp) — 우산 대여 키오스크 및 웹 서비스 · **6인 팀 팀장**, 백엔드 3인 중 한 명 · 날씨·주소·키오스크 지점 조회와 원격 관리 API + 라즈베리파이 키오스크 서버 (Spring Boot · JPA · FastAPI)
 - [코발트 커피](https://github.com/rigizer/cobalt_coffee) — 카페 주문 Android 앱 · **2인 팀 팀장** · 상품·장바구니·주문 조회·쿠폰 API + Android 상품·주문내역·결제 완료·쿠폰 화면 (Kotlin · Spring Boot · MyBatis)
-
-### 이팝콘 · 데이터수집팀 · Backend Developer (`2021.02 — 2022.05`)
-
-- **데이터 수집엔진** — 국내외 온라인 쇼핑몰 상품정보 웹 스크래핑 엔진 개발 (Java · Python · Node.js · AWS EC2)
-- **한눈에쇼핑** — LG U+ IPTV 홈쇼핑 통합 서비스의 스크래핑 엔진 + 방송 상품 ↔ 온라인 쇼핑몰 상품 매칭 시스템 개발 (Python)
 
 ### 구디아카데미 GDJ29기 · 교육생 (`2020.08 — 2021.02`)
 
@@ -156,19 +160,19 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 |------|------|-------|---------|
 | 🥇 | 2026.02 | **SKT FLY AI Challenger 8기 대상** | 개인부문 |
 | 🏅 | 2024.10 | **한국콘텐츠진흥원장상** | 2024 도서관 데이터 활용 공모전 |
-| 🥇 | 2023.02 | **SSAFY 8기 2학기 공통 프로젝트 우수상 (1위)** | [비피](https://github.com/rigizer/kiosk-bp) — 우산 대여 키오스크 |
-| 🥇 | 2022.11 | **SSAFY 8기 1학기 관통 프로젝트 최우수상 (1위)** | [코발트 커피](https://github.com/rigizer/cobalt_coffee) — 카페 주문 앱 |
 | 🥈 | 2023.05 | SSAFY 8기 2학기 자율 프로젝트 우수상 (2위) | [코드스피드](https://github.com/rigizer/codespeed) — AI 모의면접 앱 |
 | 🥉 | 2023.04 | SSAFY 8기 2학기 특화 프로젝트 우수상 (3위) | [CAR-BORN](https://github.com/rigizer/carborn) — 중고차 거래 플랫폼 |
+| 🥇 | 2023.02 | **SSAFY 8기 2학기 공통 프로젝트 우수상 (1위)** | [비피](https://github.com/rigizer/kiosk-bp) — 우산 대여 키오스크 |
+| 🥇 | 2022.11 | **SSAFY 8기 1학기 관통 프로젝트 최우수상 (1위)** | [코발트 커피](https://github.com/rigizer/cobalt_coffee) — 카페 주문 앱 |
 
 ## 🎖️ Certifications
 
-- **정보처리기사** · 한국산업인력공단 (2022.09)
-- **SQLD** · 한국데이터산업진흥원 (2024.04)
-- **정보처리기능사** · 한국산업인력공단 (2019.12)
-- **PCCP Python3 Lv.2** · 그렙 (2024.11)
 - **COS Pro 2급 Python** · YBM IT (2025.03)
+- **PCCP Python3 Lv.2** · 그렙 (2024.11)
 - **OPIc IL** · ACTFL (2024.11)
+- **SQLD** · 한국데이터산업진흥원 (2024.04)
+- **정보처리기사** · 한국산업인력공단 (2022.09)
+- **정보처리기능사** · 한국산업인력공단 (2019.12)
 - **워드프로세서 1급** · 대한상공회의소 (2010.05)
 
 ---
