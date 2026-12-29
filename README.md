@@ -115,7 +115,7 @@
 
 | 프로젝트 | 기간 | 소개 | 기술 스택 | 링크 |
 | :--- | :---: | :--- | :--- | :---: |
-| **T.mate** | - | 청각장애인을 위한 AI 음성 통화 Android App | Kotlin, Jetpack Compose, WebRTC, FastAPI, Docker | [Link](https://github.com/skt-dorandoran) |
+| **T.mate** | 25.12 - 26.02 | 청각장애인을 위한 AI 음성 통화 Android App | Kotlin, Jetpack Compose, WebRTC, FastAPI, Docker | [Link](https://github.com/skt-dorandoran) |
 | **코드스피드** | 23.04 - 23.05 | IT 취업준비생을 위한 AI 모의면접 App | Java 17, Spring Boot, JPA, Docker, Jenkins | [Link](https://github.com/rigizer/codespeed) |
 | **비피** | 23.01 - 23.02 | 우산 대여 키오스크 및 웹 서비스 | Spring Boot, JPA, YOLOv3, BootPay | [Link](https://github.com/rigizer/kiosk-bp) |
 | **CAR-BORN** | 23.02 - 23.04 | 블록체인 기반 중고차 거래 플랫폼 | Java, Spring Boot, Klaytn, AWS EC2 | [Link](https://github.com/rigizer/carborn) |
