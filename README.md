@@ -43,18 +43,11 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 
 ### 🧰 Open Source & Side Projects
 
-> 직접 만들거나 팀으로 개발해 공개한 저장소들
+> 직접 만들어 공개한 저장소들
 
 - **[galaxybook3go-ubuntu](https://github.com/rigizer/galaxybook3go-ubuntu)** · [Releases](https://github.com/rigizer/galaxybook3go-ubuntu/releases) <sup>OSS</sup>
   갤럭시북3 Go 5G(ARM64)에서 **Ubuntu 26.04**를 쓰기 위한 이식 프로젝트. **단독 개발**.
   **커널 패치 · 디바이스 트리 · 드라이버 4종 · 이미지 빌드 스크립트**로 구성하고, GitHub Actions로 펌웨어를 뺀 부팅 이미지를 배포. 최신 커널(7.3.8)은 실기기 부팅 확인 전.
-
-- **[LMS-X](https://github.com/rigizer/LMS-X)** · 교육기관용 학습 관리 시스템
-  학생·강사·운영자·관리자가 수강 신청, 출석, 과제, 평가를 처리하는 웹 서비스. **6인 팀**에서 **초기 구성 · DB 스키마 · 강사 기능** 담당.
-  Java · Spring Boot · MyBatis · MariaDB · Docker 기반.
-
-- **[llm-chatbot](https://github.com/rigizer/llm-chatbot)** · 캐릭터 대화 챗봇 (SKT FLY AI 8기 팀 프로젝트)
-  사용자가 정한 성격과 관계 설정으로 대화하는 LLM 챗봇. **FastAPI + LangChain** 백엔드와 채팅 화면 구현, **Docker · Nginx Proxy Manager** 서버 구성 문서화.
 
 - **[notepad](https://github.com/rigizer/notepad)** · 실시간 공유 메모장
   10개 채널을 여러 명이 동시에 편집하는 웹 메모장. **Socket.IO**로 변경 사항을 즉시 전파하고, DB 없이 파일로 저장해 **재시작 후에도 내용 복원**.
@@ -67,6 +60,7 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 
 - **[T.mate](https://github.com/skt-dorandoran)** — 청각장애인을 위한 AI 음성 통화 Android 앱 · **팀장** · **Android 앱 총괄** + 통화 시그널링 서버
 - 상대방의 말 → **실시간 자막**, 입력한 글 → **음성**으로 전달 · Kotlin · Jetpack Compose · **커스텀 WebRTC**
+- **[llm-chatbot](https://github.com/rigizer/llm-chatbot)** — 사용자가 정한 성격과 관계 설정으로 대화하는 LLM 챗봇 · 팀 프로젝트 · **FastAPI + LangChain** 백엔드와 채팅 화면 구현 + **Docker · Nginx Proxy Manager** 서버 구성 문서화
 - **대상 (개인부문)** 수상
 
 ### 팀스파르타 · 멀티캠퍼스 · AI 교육 보조강사 (`2026.05 — 2026.08`)
@@ -109,6 +103,7 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 ### 구디아카데미 GDJ29기 · 교육생 (`2020.08 — 2021.02`)
 
 - 금융 오픈플랫폼(자바)기반 핀테크 개발자 양성과정 수료
+- **[LMS-X](https://github.com/rigizer/LMS-X)** — 학생·강사·운영자·관리자가 수강 신청, 출석, 과제, 평가를 처리하는 교육기관용 학습 관리 시스템 · **6인 팀** · **초기 구성 · DB 스키마 · 강사 기능** 담당 (Java · Spring Boot · MyBatis · MariaDB · Docker)
 
 ---
 
