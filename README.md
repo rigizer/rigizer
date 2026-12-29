@@ -1,155 +1,196 @@
 <div align="center">
 
-# 👨‍💻 Jaeyong Han (한재용)
-**Backend/AI Developer**
+# 한재용 · Jaeyong Han
 
-*첫 번째 사랑은 Java, 두 번째 사랑은 Spring, 마지막 사랑은 Docker* <br>
-*SW개발과 Linux라면 사족을 못 쓰는 Backend/AI 엔지니어입니다.*
+### `Backend / AI Developer` · Java · Spring Boot · Python · Docker
 
-[![Email](https://img.shields.io/badge/Email-rigizer@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rigizer@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rigizer-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://kr.linkedin.com/in/rigizer)
-[![Blog](https://img.shields.io/badge/Blog-codespeed.tistory.com-2C3E50?style=flat-square&logo=google-chrome&logoColor=white)](https://codespeed.tistory.com)
-[![Instagram](https://img.shields.io/badge/Instagram-jy__han65-E4405F?style=flat-square&logo=instagram&logoColor=white)](http://instagram.com/jy_han65)
+SW개발과 Linux라면 사족을 못 쓰는 Backend/AI 엔지니어입니다.<br/>
+교육·이커머스·통신 분야에서 **백엔드 서비스**와 **AI Agent**를 만들어 왔습니다.
+
+[![Tech Blog](https://img.shields.io/badge/Tech_Blog-2C3E50?style=flat-square&logo=tistory&logoColor=white)](https://codespeed.tistory.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=Gmail&logoColor=white)](mailto:rigizer@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://kr.linkedin.com/in/rigizer)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/jy_han65)
 
 </div>
 
-<br>
+---
 
-## 💡 About Me
-- 모르는 것을 모른다고 솔직하게 말하고, **문제를 해결하는 것**에 집중합니다.
-- 한 번 경험한 Issue는 두 번 다시 겪지 않도록 **문서로 기록 후 복기**합니다.
-  - 문제의 원인을 분석하고, 해결 방법 및 과정을 `LLM-Wiki`를 활용하여 기록하고 있습니다.
-- 기존 시스템 구성에 **의문을 제기하고 개선 방향을 꾸준히 고민**합니다.
-- 재활용성이 높은 코드 작성을 추구하며 객체지향 개념을 도입하여 프로그래밍합니다.
+## 🌱 About
 
-<br>
+모르는 것은 모른다고 솔직하게 말하고, **문제를 해결하는 것**에 집중합니다.
+한 번 겪은 이슈는 **원인 분석 · 해결 과정 기록 · 복기**로 남기고, 기존 구성에 의문을 제기하며 개선 방향을 고민합니다.
+
+```yaml
+focus:
+  - Backend API (Java, Spring Boot, JPA, MyBatis)
+  - AI Agent (Python, Node.js, LLM, OCR)
+  - Infra (Docker, Jenkins, Nginx, Linux)
+based_in: Suwon, KR
+career: 2021 ~ (이팝콘 → SSAFY 코치 → 페르세우스그룹 → 글라우드 → SK텔레콤)
+```
+
+---
+
+## 🏢 Now — SK텔레콤 · AI Agent Engineer (`2026.08 ~ 2027.12`)
+
+AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만들고 있습니다.
+
+| Project | Domain | Highlights |
+|---------|--------|------------|
+| **세무전표 Agent** — 전표 검토 | 세무 · 전자결재 (`2026.10 ~ 2026.12`) | 접수된 전표·증빙자료를 **LLM으로 판정** → 전자결재에 표시할 **검토결과 생성** · Python · Node.js |
+| **가족등록 Agent** — 가족관계 등록 | 가족관계/혼인증명 서류 (`2026.08 ~ 2026.10`) | 서류를 **OCR로 읽어** 등록 가능한 가족 선별 → 기존 등록 여부·관계 확인 → **등록까지 연결** · Python · Node.js |
+
+### 🧰 Open Source & Side Projects
+
+> 직접 만들거나 팀으로 개발해 공개한 저장소들
+
+- **[galaxybook3go-ubuntu](https://github.com/rigizer/galaxybook3go-ubuntu)** · [Releases](https://github.com/rigizer/galaxybook3go-ubuntu/releases) <sup>OSS</sup>
+  갤럭시북3 Go 5G(ARM64)에서 **Ubuntu 26.04**를 쓰기 위한 이식 프로젝트. **단독 개발**.
+  **커널 패치 · 디바이스 트리 · 드라이버 4종 · 이미지 빌드 스크립트**로 구성하고, GitHub Actions로 펌웨어를 뺀 부팅 이미지를 배포. 최신 커널(7.3.8)은 실기기 부팅 확인 전.
+
+- **[LMS-X](https://github.com/rigizer/LMS-X)** · 교육기관용 학습 관리 시스템
+  학생·강사·운영자·관리자가 수강 신청, 출석, 과제, 평가를 처리하는 웹 서비스. **6인 팀**에서 **초기 구성 · DB 스키마 · 강사 기능** 담당.
+  Java · Spring Boot · MyBatis · MariaDB · Docker 기반.
+
+- **[llm-chatbot](https://github.com/rigizer/llm-chatbot)** · 캐릭터 대화 챗봇 (SKT FLY AI 8기 팀 프로젝트)
+  사용자가 정한 성격과 관계 설정으로 대화하는 LLM 챗봇. **FastAPI + LangChain** 백엔드와 채팅 화면 구현, **Docker · Nginx Proxy Manager** 서버 구성 문서화.
+
+- **[notepad](https://github.com/rigizer/notepad)** · 실시간 공유 메모장
+  10개 채널을 여러 명이 동시에 편집하는 웹 메모장. **Socket.IO**로 변경 사항을 즉시 전파하고, DB 없이 파일로 저장해 **재시작 후에도 내용 복원**.
+
+---
+
+## 📚 Selected Past Work
+
+### SKT FLY AI Challenger 8기 · 교육생 (`2025.12 — 2026.02`)
+
+- **[T.mate](https://github.com/skt-dorandoran)** — 청각장애인을 위한 AI 음성 통화 Android 앱 · **팀장** · **Android 앱 총괄** + 통화 시그널링 서버
+- 상대방의 말 → **실시간 자막**, 입력한 글 → **음성**으로 전달 · Kotlin · Jetpack Compose · **커스텀 WebRTC**
+- **대상 (개인부문)** 수상
+
+### 팀스파르타 · 멀티캠퍼스 · AI 교육 보조강사 (`2026.05 — 2026.08`)
+
+- **팀스파르타** — 생성형 AI 교육 기술튜터 (2026.07 — 2026.08)
+- **멀티캠퍼스** — AI Agent 실습코치 (2026.05 — 2026.08)
+
+### 글라우드 · Product Engineering · AI/Data 엔지니어 (`2025.07 — 2025.09`)
+
+- 구강 스캔 데이터 기반 AI 모델 개발 — Python · **TensorFlow** 데이터 처리 및 분석
+- GCP VM · Cloud Run · Firebase 환경 사용
+
+### 페르세우스그룹 · 개발팀 · Backend Developer (`2025.02 — 2025.03`)
+
+- **해밀평생교육원 LMS** — Java JSP 기반 시스템 유지/보수 · MSSQL 관리
+- 개발서버 이전 + 인수/인계 문서 작성
+
+### 아이 북 유 · 백엔드 (`2024.09 — 2025.01`)
+
+- **[library-backend](https://github.com/project-ibooku/library-backend)** — 도서 리뷰를 위치와 함께 나누고 주변 도서관의 대출 가능 여부를 알려 주는 앱의 API 서버
+- **백엔드 API · DB 설계 · 배포 자동화** 담당 · Java · Spring Boot · JPA · MariaDB
+
+### 삼성청년SW아카데미 9-10기 · 프로젝트 실습코치 (`2023.06 — 2024.05`)
+
+- 교육생 프로젝트 코칭 + 전국 교육생 대상 **Linux 코치세션** 진행
+- Docker · Jenkins · GitLab CI/CD 학습자료 제공
+
+### 삼성청년SW아카데미 8기 · 교육생, 모바일 트랙 (`2022.08 — 2023.06`)
+
+- [코드스피드](https://github.com/rigizer/codespeed) — IT 취업준비생을 위한 AI 모의면접 App (Java 17 · Spring Boot · JPA · Docker · Jenkins)
+- [CAR-BORN](https://github.com/rigizer/carborn) — 블록체인 기반 중고차 거래 플랫폼 (Java · Spring Boot · Klaytn · AWS EC2)
+- [비피](https://github.com/rigizer/kiosk-bp) — 우산 대여 키오스크 및 웹 서비스 · **6인 팀 팀장**, 백엔드 3인 중 한 명 · 날씨·주소·키오스크 지점 조회와 원격 관리 API + 라즈베리파이 키오스크 서버 (Spring Boot · JPA · FastAPI)
+- [코발트 커피](https://github.com/rigizer/cobalt_coffee) — 카페 주문 Android 앱 · **2인 팀 팀장** · 상품·장바구니·주문 조회·쿠폰 API + Android 상품·주문내역·결제 완료·쿠폰 화면 (Kotlin · Spring Boot · MyBatis)
+
+### 이팝콘 · 데이터수집팀 · Backend Developer (`2021.02 — 2022.05`)
+
+- **데이터 수집엔진** — 국내외 온라인 쇼핑몰 상품정보 웹 스크래핑 엔진 개발 (Java · Python · Node.js · AWS EC2)
+- **한눈에쇼핑** — LG U+ IPTV 홈쇼핑 통합 서비스의 스크래핑 엔진 + 방송 상품 ↔ 온라인 쇼핑몰 상품 매칭 시스템 개발 (Python)
+
+### 구디아카데미 GDJ29기 · 교육생 (`2020.08 — 2021.02`)
+
+- 금융 오픈플랫폼(자바)기반 핀테크 개발자 양성과정 수료
+
+---
 
 ## 🛠️ Tech Stack
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339939?style=for-the-badge&logo=node.js&logoColor=white">
-</p>
+**Languages**
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### Database
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white">
-</p>
+**AI / LLM**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-### Infra & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white">
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-</p>
+**Backend / Mobile**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339939?style=flat-square&logo=nodedotjs&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 
-<br>
+**DB**
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square)
 
-## 🚀 Projects
+**DevOps / Infra**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-- 실무
+**Tools**
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 
-<table>
-  <tr>
-    <th align="left" nowrap>프로젝트</th>
-    <th nowrap>기간</th>
-    <th align="left">소개</th>
-    <th align="left" nowrap>기술 스택</th>
-    <th nowrap>링크</th>
-  </tr>
-  <tr>
-    <td nowrap><b>세무전표 Agent</b></td>
-    <td align="center" nowrap>26.10 - 26.12</td>
-    <td>접수된 전표와 증빙자료를 LLM을 이용하여 판정 후 전자결재에 표시할 검토결과를 만드는 AI Agent</td>
-    <td nowrap>Python, Node.js</td>
-    <td align="center" nowrap>SK텔레콤</td>
-  </tr>
-  <tr>
-    <td nowrap><b>가족등록 Agent</b></td>
-    <td align="center" nowrap>26.08 - 26.10</td>
-    <td>가족관계/혼인증명 서류를 OCR로 읽어 등록 가능한 가족을 선별하고, 기존 등록 여부와 관계를 확인해 등록까지 이어 주는 AI Agent</td>
-    <td nowrap>Python, Node.js</td>
-    <td align="center" nowrap>SK텔레콤</td>
-  </tr>
-  <tr>
-    <td nowrap><b>해밀평생교육원</b></td>
-    <td align="center" nowrap>25.02 - 25.03</td>
-    <td>Java JSP로 구성되어 있는 LMS 시스템 유지/보수</td>
-    <td nowrap>Java, JSP, MSSQL</td>
-    <td align="center" nowrap>페르세우스그룹<br>(해밀평생교육원)</td>
-  </tr>
-  <tr>
-    <td nowrap><b>한눈에쇼핑</b></td>
-    <td align="center" nowrap>21.07 - 22.05</td>
-    <td>LG U+ IPTV 홈쇼핑 통합 서비스 '한눈에쇼핑'의 웹 스크래핑 엔진 및 방송 상품-온라인 쇼핑몰 상품 매칭 시스템 개발</td>
-    <td nowrap>Python</td>
-    <td align="center" nowrap>이팝콘(LG U+)</td>
-  </tr>
-  <tr>
-    <td nowrap><b>데이터 수집엔진</b></td>
-    <td align="center" nowrap>21.02 - 22.05</td>
-    <td>국내외 온라인 쇼핑몰의 상품정보를 수집하는 웹 스크래핑 엔진 개발</td>
-    <td nowrap>Java, Python,<br>Node.js, AWS EC2</td>
-    <td align="center" nowrap>이팝콘</td>
-  </tr>
-</table>
-<!-- | 프로젝트 | 기간 | 소개 | 기술 스택 | 링크 |
-| :--- | :---: | :--- | :-- | :---: |
-| **세무전표 Agent** | 26.10 - 26.12 | 접수된 전표와 증빙자료를 LLM을 이용하여 판정 후 전자결재에 표시할 검토결과를 만드는 AI Agent | Python, Node.js | SK텔레콤 |
-| **가족등록 Agent** | 26.08 - 26.10 | 가족관계/혼인증명 서류를 OCR로 읽어 등록 가능한 가족을 선별하고, 기존 등록 여부와 관계를 확인해 등록까지 이어 주는 AI Agent | Python, Node.js | SK텔레콤 |
-| **해밀평생교육원** | 25.02 - 25.03 | Java JSP로 구성되어 있는 LMS 시스템 유지/보수 | Java, JSP, MSSQL | 페르세우스그룹 (해밀평생교육원) |
-| **한눈에쇼핑** | 21.07 - 22.05 | LG U+ IPTV 홈쇼핑 통합 서비스 '한눈에쇼핑'의 웹 스크래핑 엔진 및 방송 상품-온라인 쇼핑몰 상품 매칭 시스템 개발 | Python | 이팝콘(LG U+) |
-| **데이터 수집엔진** | 21.02 - 22.05 | 국내외 온라인 쇼핑몰의 상품정보를 수집하는 웹 스크래핑 엔진 개발 | Java, Python, <br>Node.js, AWS EC2 | 이팝콘 | -->
-
-
-
-- 학습
-
-| 프로젝트 | 기간 | 소개 | 기술 스택 | 링크 |
-| :--- | :---: | :--- | :--- | :---: |
-| **T.mate** | 25.12 - 26.02 | 청각장애인을 위한 AI 음성 통화 Android App | Kotlin, Jetpack Compose, WebRTC, FastAPI, Docker | [Link](https://github.com/skt-dorandoran) |
-| **코드스피드** | 23.04 - 23.05 | IT 취업준비생을 위한 AI 모의면접 App | Java 17, Spring Boot, JPA, Docker, Jenkins | [Link](https://github.com/rigizer/codespeed) |
-| **비피** | 23.01 - 23.02 | 우산 대여 키오스크 및 웹 서비스 | Spring Boot, JPA, YOLOv3, BootPay | [Link](https://github.com/rigizer/kiosk-bp) |
-| **CAR-BORN** | 23.02 - 23.04 | 블록체인 기반 중고차 거래 플랫폼 | Java, Spring Boot, Klaytn, AWS EC2 | [Link](https://github.com/rigizer/carborn) |
-| **아이 북 유** | 24.09 - 25.01 | 동네 도서 리뷰 App | Spring Boot, MySQL, React, AWS EB | [Link](https://github.com/project-ibooku) |
-
-<br>
-
-## 📖 Study
-
-- **SKT FLY AI Challenger** | 8기 교육생 (2025.12 - 2026.02)
-- **삼성청년SW아카데미** | 8기 교육생, 모바일 트랙 (2022.08 - 2023.06)
-- **구디아카데미** | GDJ29기, 금융 오픈플랫폼(자바)기반 핀테크 개발자 양성과정 (2020.08 - 2021.02)
-
-<br>
-
-## 🏢 Work Experience
-
-- **SK텔레콤** | AX기술지원팀, AI Agent Engineer(계약직) (2026.08 - 2027.12)
-- **팀스파르타** | 생성형 AI 교육 기술튜터(보조강사) (2026.07 - 2026.08)
-- **멀티캠퍼스** | AI Agent 실습코치(보조강사) (2026.05 - 2026.08)
-- **글라우드** | Product Engineering, AI/Data 엔지니어 (2025.07 - 2025.09)
-- **페르세우스그룹** | 개발팀, Backend Developer (2025.02 - 2025.03)
-- **삼성청년SW아카데미** | 9-10기 프로젝트 실습코치 (2023.06 - 2024.05)
-- **(주)이팝콘** | 데이터수집팀, Backend Developer (2021.02 - 2022.05)
-
-<br>
+---
 
 ## 🏆 Awards
 
-- **대상 (개인부문)** | SKT FLY AI Challenger 8기 (2026.02)
-- **한국콘텐츠진흥원장상** | 2024 도서관 데이터 활용 공모전 (2024.10)
-- **우수상 (2위)** | SSAFY 8기 2학기 자율 프로젝트 (2023.05)
-- **우수상 (3위)** | SSAFY 8기 2학기 특화 프로젝트 (2023.04)
-- **우수상 (1위)** | SSAFY 8기 2학기 공통 프로젝트 (2023.02)
-- **최우수상 (1위)** | SSAFY 8기 1학기 관통 프로젝트 (2022.11)
+| Tier | Date | Title | Project |
+|------|------|-------|---------|
+| 🥇 | 2026.02 | **SKT FLY AI Challenger 8기 대상** | 개인부문 |
+| 🏅 | 2024.10 | **한국콘텐츠진흥원장상** | 2024 도서관 데이터 활용 공모전 |
+| 🥇 | 2023.02 | **SSAFY 8기 2학기 공통 프로젝트 우수상 (1위)** | [비피](https://github.com/rigizer/kiosk-bp) — 우산 대여 키오스크 |
+| 🥇 | 2022.11 | **SSAFY 8기 1학기 관통 프로젝트 최우수상 (1위)** | [코발트 커피](https://github.com/rigizer/cobalt_coffee) — 카페 주문 앱 |
+| 🥈 | 2023.05 | SSAFY 8기 2학기 자율 프로젝트 우수상 (2위) | [코드스피드](https://github.com/rigizer/codespeed) — AI 모의면접 앱 |
+| 🥉 | 2023.04 | SSAFY 8기 2학기 특화 프로젝트 우수상 (3위) | [CAR-BORN](https://github.com/rigizer/carborn) — 중고차 거래 플랫폼 |
 
-<br>
+## 🎖️ Certifications
+
+- **정보처리기사** · 한국산업인력공단 (2022.09)
+- **SQLD** · 한국데이터산업진흥원 (2024.04)
+- **정보처리기능사** · 한국산업인력공단 (2019.12)
+- **PCCP Python3 Lv.2** · 그렙 (2024.11)
+- **COS Pro 2급 Python** · YBM IT (2025.03)
+- **OPIc IL** · ACTFL (2024.11)
+- **워드프로세서 1급** · 대한상공회의소 (2010.05)
+
+---
+
+## 📊 GitHub
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rigizer&theme=tokyonight&hide_border=true&date_format=Y-m-j">
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=rigizer&theme=graywhite&hide_border=true&date_format=Y-m-j">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+<sub>"첫 번째 사랑은 Java, 두 번째 사랑은 Spring, 마지막 사랑은 Docker."</sub>
+</div>
