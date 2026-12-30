@@ -52,7 +52,7 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 - **[notepad](https://github.com/rigizer/notepad)** · 실시간 공유 메모장
   10개 채널을 여러 명이 동시에 편집하는 웹 메모장. **Socket.IO**로 변경 사항을 즉시 전파하고, DB 없이 파일로 저장해 **재시작 후에도 내용 복원**.
 
-- **[아이 북 유](https://github.com/project-ibooku/library-backend)** · 동네 도서 리뷰 앱의 API 서버 (2024.09 — 2025.01)
+- **[아이 북 유](https://github.com/project-ibooku)** · 동네 도서 리뷰 앱의 API 서버 (2024.09 — 2025.01)
   도서 리뷰를 위치와 함께 나누고 주변 도서관의 대출 가능 여부를 알려 주는 앱. **2인 팀**에서 **백엔드 API · DB 설계 · 배포 자동화** 담당.
   Java · Spring Boot · JPA · MariaDB 기반.
 
@@ -159,7 +159,7 @@ AX기술지원팀에서 서류 검토와 등록 업무를 돕는 AI Agent를 만
 | Tier | Date | Title | Project |
 |------|------|-------|---------|
 | 🥇 | 2026.02 | **SKT FLY AI Challenger 8기 대상** | 개인부문 |
-| 🏅 | 2024.10 | **한국콘텐츠진흥원장상** | 2024 도서관 데이터 활용 공모전 |
+| 🏅 | 2024.10 | **2024 도서관 데이터 활용 공모전 한국콘텐츠진흥원장상 (장려상)** | [아이 북 유](https://github.com/project-ibooku) — 동네 도서 리뷰 앱 |
 | 🥈 | 2023.05 | SSAFY 8기 2학기 자율 프로젝트 우수상 (2위) | [코드스피드](https://github.com/rigizer/codespeed) — AI 모의면접 앱 |
 | 🥉 | 2023.04 | SSAFY 8기 2학기 특화 프로젝트 우수상 (3위) | [CAR-BORN](https://github.com/rigizer/carborn) — 중고차 거래 플랫폼 |
 | 🥇 | 2023.02 | **SSAFY 8기 2학기 공통 프로젝트 우수상 (1위)** | [비피](https://github.com/rigizer/kiosk-bp) — 우산 대여 키오스크 |
